@@ -25,7 +25,7 @@ account being queried. If a browser-facing integration then reflects those
 differences back to the caller, the system is doing more than authentication. It
 is also giving the caller a way to sort or screen payment-account inputs.
 
-This repository argues that the core issue is not only one gateway bug or one
+Our paper argues that the core issue is not only one gateway bug or one
 merchant mistake. It is a broader ordering problem across a multi-party payment
 stack: account-linked processing can happen too early, and some integrations can
 make the results visible at the edge.

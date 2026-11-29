@@ -57,7 +57,7 @@ cardholder challenge is completed.
 
 ## The Core Claim
 
-The repository makes a narrow but important claim:
+Our paper makes a narrow but important claim:
 
 - In some browser-mediated 3DS deployments, pre-authorization processing can
   produce caller-visible differences tied to the submitted account context.
@@ -101,7 +101,7 @@ boundaries are in [CLAIMS.md](CLAIMS.md).
 
 ## What The Study Does Not Claim
 
-This repository is intentionally conservative about scope.
+Our paper is intentionally conservative about scope.
 
 - It does **not** claim universal exposure across all EMV 3DS deployments.
 - It does **not** claim that every compared input corresponded to a live issued
@@ -132,7 +132,7 @@ system still performs informative account-linked work before proof.
 
 ## Why This Is Bigger Than One Integration
 
-This repository treats the issue as a multi-party architectural problem rather
+Our paper treats the issue as a multi-party architectural problem rather
 than as one isolated implementation defect.
 
 - The **merchant or gateway** controls the public-facing integration edge.
@@ -146,7 +146,7 @@ locally reasonable while the overall system still reveals too much too early.
 
 ## Public Operational Context
 
-This repository also reviews public, third-party evidence showing that
+Our paper also reviews public, third-party evidence showing that
 authentication-stage classification is not only a laboratory concern.
 
 - Public archives show scripts and services that classify 3DS outcomes at the
@@ -171,7 +171,7 @@ goal is:
 - **Do not let early defensive signals become attacker-visible feedback.**
 - **Do require uniform, constant-time behavior when authority is absent.**
 
-This repository therefore separates:
+Our paper therefore separates:
 
 - **Immediate containment:** remove client-visible reason codes and internal
   artifacts, bind checkout context server-side, make transitions single-use, and
